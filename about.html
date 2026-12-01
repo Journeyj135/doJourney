@@ -1,0 +1,140 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/static/style_about_page.css" />
+    <script src="/static/myScript.js"></script>
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <nav>
+      <div class="nav-container" id="navbar">
+        <a class="logo" id="title">Journeys MMA Center</a>
+        <a href="home.html" class="links">Home</a>
+        <a class="active links">About</a>
+        <!-- "Hambdurger menu" / "Bar icon" to toggle the navigation links -->
+        <a href="javascript:void(0);" class="icon" onclick="iconButton()">
+          <i class="fa fa-bars"></i>
+        </a>
+      </div>
+    </nav>
+    <main class="info">
+      <div class="container fs-1">
+        <h1 class="text-center fw-bold lh-lg font-monospace">
+          What is <span style="color: #095cb5">DoJo</span>urney?
+        </h1>
+        <p class="about-info text-center fw-normal">
+          DoJourney(dojo-journey) is a webpage where<br />past, present and
+          future clients can sign up for private lessons.<br />This is a basic
+          website designed to look up information <br />about the coach you are
+          working with.<br />
+          The different classes you can take<br />
+          and hear from clients about their experience with the coach.<br />
+          There is also a contact page where you can send messages<br />
+          and additional information.
+        </p>
+      </div>
+
+      <img
+        class="ko shadow p-3 mb-5 bg-body-tertiary rounded"
+        src="static/ufc_ko.JPG"
+        rel="journeys ko win"
+        width="350"
+      />
+      <img
+        class="ny shadow-lg p-3 mb-5 bg-body-tertiary rounded"
+        src="static/cartoon_journey.JPG"
+        rel="cartoon journey"
+        width="250"
+      />
+    </main>
+
+    <!-- PRICING INFO  -->
+    <h1 id="price-heading">PRICING</h1>
+    <br />
+    <div id="price-container">
+      <div
+        id="basic"
+        class="price-info rounded border border-primary shadow p-3 mb-5 bg-body-tertiary rounded"
+      >
+        <div>
+          <h2 class="price-heading fw-bolder">BASIC</h2>
+          <p class="fw-lighter opacity-50"><i>Basic Package info.</i></p>
+        </div>
+        <h2 class="price fg-success">$39.99</h2>
+        <div class="package-info">
+          <ul>
+            <li><small>Boxing</small></li>
+            <li><small>Kickboxing/MuayThai</small></li>
+            <li><small>MMA</small></li>
+          </ul>
+        </div>
+        <div><button class="buy-btn">BUY</button></div>
+      </div>
+      <div
+        id="standard"
+        class="price-info rounded border border-primary shadow p-3 mb-5 bg-body-tertiary rounded"
+      >
+        <div>
+          <h2 class="price-heading fw-bolder">STANDARD</h2>
+          <p class="fw-lighter opacity-50"><em>Standard Package info.</em></p>
+        </div>
+        <h2 class="price fg-success">$49.99</h2>
+        <div class="package-info">
+          <ul>
+            <li><small>Boxing Kickboxing/MuayThai</small></li>
+            <li><small>MMA Positional Tactics</small></li>
+            <li><small>Ground&Pound Tactics</small></li>
+          </ul>
+        </div>
+        <div><button class="buy-btn">BUY</button></div>
+      </div>
+      <div
+        style="border: 1px solid black"
+        id="premium"
+        class="price-info rounded border border-primary shadow p-3 mb-5 bg-body-tertiary rounded"
+      >
+        <div>
+          <h2 class="price-heading fw-bolder">PREMIUM</h2>
+          <p class="fw-lighter opacity-50"><i>Premium Package info.</i></p>
+        </div>
+        <h2 class="price fg-success">$59.99</h2>
+        <div class="package-info">
+          <ul>
+            <li><small>Boxing, KB, MuayThai</small></li>
+
+            <li><small>MMA Positional Tactics</small></li>
+            <li><small>Ground&Pound Tactics</small></li>
+            <li><small>Record & Playback</small></li>
+          </ul>
+          <div class="premium"><button class="buy-btn">BUY</button></div>
+        </div>
+      </div>
+    </div>
+    <br />
+    <a href="home.html"
+      ><button class="about-btn btn btn-primary fw-lighter">
+        Return to Home Page
+      </button></a
+    >
+    <footer>
+      <p class="blockquote-footer">
+        Copyright <span style="color: #008cba">DOJO</span>URNEY 2026
+      </p>
+    </footer>
+  </body>
+</html>
