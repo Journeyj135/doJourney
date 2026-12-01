@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign up Page</title>
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="static/style-signup.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="myScript.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <nav>
+      <div class="nav-container" id="navbar">
+        <a href="" class="logo" id="title">Journeys MMA Center</a>
+        <a class="links" href="about.html">About</a>
+        <!-- "Hambdurger menu" / "Bar icon" to toggle the navigation links -->
+        <a href="javascript:void(0);" class="icon" onclick="iconButton()">
+          <i class="fa fa-bars"></i>
+        </a>
+      </div>
+    </nav>
+    <div class="body-container">
+      <div class="container-fluid p-3 object-fit-cover">
+        <h1 class="mx-auto text-light fs-1" style="width: 300px">
+          Sign Up Here!
+        </h1>
+        <div id="msg"></div>
+        <div class="container text-light">
+          <form id="signupForm">
+            <div class="mb-3">
+              <label for="name" class="form-label lead">Full Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                name="name"
+                required
+                autocomplete="on"
+                autofocus
+              />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label lead">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                aria-describedby="emailHelp"
+                name="email"
+                required
+                autocomplete="on"
+              />
+              <div id="emailHelp" class="form-text text-light">
+                We'll never share your email with anyone else.
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label lead">Password</label>
+              <input
+                type="password"
+                class="form-control"
+                id="password"
+                name="password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary submitBtn">
+              Submit
+            </button>
+            <p>
+              Already have an Account?
+              <a class="login-btn text-success p-2 fw-bold" href="login.html"
+                >LOGIN HERE</a
+              >
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <p>Copyright <span style="color: #008cba">DOJO</span>URNEY 2026</p>
+    </footer>
+  </body>
+</html>
